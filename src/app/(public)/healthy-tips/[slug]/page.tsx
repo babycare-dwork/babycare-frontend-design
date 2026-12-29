@@ -129,7 +129,7 @@ export default function HealthyPage() {
               src={data.image}
               alt={data.title}
               fill
-              className="object-cover"
+              className="object-contain"
               priority
             />
           </div>

@@ -159,7 +159,7 @@ export default function HealthyTips() {
               {healthyTips.map((tip) => (
                 <article
                   key={tip.slug}
-                  className="group bg-card border-2 border-border rounded-lg overflow-hidden hover:shadow-lg hover:border-primary/50 transition-all cursor-pointer flex flex-col"
+                  className="group bg-card border-2 border-border rounded-lg overflow-hidden hover:shadow-lg hover:border-primary/50 transition-all flex flex-col"
                 >
                   <div className="relative w-full h-56 sm:h-64 md:h-72 overflow-hidden bg-muted">
                     <Image

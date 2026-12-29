@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@plugin "@tailwindcss/typography";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -16,9 +17,13 @@
  */
 
 @theme inline {
-  --font-sans: var(--font-nunito-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-display: var(--font-nunito), var(--font-nunito-sans), ui-rounded, system-ui, sans-serif;
-  --font-brand: var(--font-montserrat), var(--font-nunito-sans), system-ui, sans-serif;
+  --font-sans:
+    var(--font-nunito-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display:
+    var(--font-nunito), var(--font-nunito-sans), ui-rounded, system-ui,
+    sans-serif;
+  --font-brand:
+    var(--font-montserrat), var(--font-nunito-sans), system-ui, sans-serif;
 
   /* Brand colours */
   --color-surface: var(--surface);
